@@ -1,6 +1,23 @@
 @SMT_Lab10_PMS_API_HostAddress = http://localhost:5283
 
-GET {{SMT_Lab10_PMS_API_HostAddress}}/weatherforecast/
+GET {{SMT_Lab10_PMS_API_HostAddress}}/api/Products
 Accept: application/json
 
 ###
+
+POST {{SMT_Lab10_PMS_API_HostAddress}}/api/Products
+Content-Type: application/json
+
+{
+  "title": "Ceramic Vase",
+  "description": "Handmade living-room vase",
+  "image": "",
+  "price": 2450,
+  "quantity": 14,
+  "status": "Available"
+}
+
+###
+
+GET {{SMT_Lab10_PMS_API_HostAddress}}/api/Products/1
+Accept: application/json
